@@ -160,7 +160,7 @@ impl Position {
             }
 
             // twofold before root
-            if i < ply as usize {
+            if i <= ply as usize {
                 return true;
             }
 
